@@ -118,40 +118,41 @@
         height: 55px;
         background: #333;
     }
+    .bulb-top{
+        height: 20px;
+        width: 40px;
+        background-color: #2a2a2a;
+    }
     .shade{
         width: 90px;
         height: 45px;
-        background: #222;
-        clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+        background-color: #222;
     }
     .bulb{
         width: 26px;
         height: 14px;
         margin-top: -4px;
-        background: #777;
+        background-color: #ffea00;
         border-radius: 0 0 20px 20px;
         transition: 0.4s;
     }
     #lamp-toggle:checked ~ .lamp .bulb{
-        background: #fff6b0;
+        background-color: #fff6b0;
         box-shadow: 0 0 20px 10px gold, 0 0 60px 25px rgba(255, 215, 0, 0.6);
     }
 
 </style>
 
 <body>
+    <a href="dark.html">
+        <div class="lamp">
+            <span class="wire"></span>
+            <div class="bulb-top"></div>
+            <span class="shade"></span>
+            <span class="bulb"></span>
+        </div>
+    </a>
 
-    <div class="lamp">
-        <span class="wire"></span>
-        <span class="shade"></span>
-        <span class="bulb"></span>
-    </div>
-
-    <div class="rays">
-        <div class="beam"></div>
-        <div class="dim"></div>
-        <div class="spot"></div>
-    </div>
 
     <header><h1>Pushkar</h1></header>
     <!-- <div class="bulb">
